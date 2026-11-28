@@ -109,7 +109,7 @@ This project demonstrates how logistics data can be transformed into actionable 
 ![Overall Dashboard](https://github.com/vidhanti-abhishek/Logistics-dashboard/blob/main/Screenshot%202026-11-28%20153405.png)
 
 ### 2. Drivers Overview
-![Drivers Dashboard](./images/drivers-overview.png)
+![Drivers Dashboard](https://github.com/vidhanti-abhishek/Logistics-dashboard/blob/main/Screenshot%202026-11-28%20153423.png)
 
 ### 3. Hubs Overview
 ![Hubs Dashboard](./images/hubs-overview.png)
